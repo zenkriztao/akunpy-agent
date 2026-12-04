@@ -1,0 +1,15 @@
+{
+  "name": "akunpy",
+  "version": "1.1.0",
+  "description": "Zero-dependency JavaScript SDK and CLI for akunpy's public read-only API: live IDR prices, status and FAQ for Claude, ChatGPT, SuperGrok, Gemini and TradingView in Indonesia.",
+  "main": "src/index.js",
+  "bin": { "akunpy": "bin/akunpy.js" },
+  "files": ["src", "bin", "README.md", "AGENTS.md", "LICENSE"],
+  "engines": { "node": ">=18" },
+  "homepage": "https://akunpy.com/developers",
+  "repository": { "type": "git", "url": "git+https://github.com/zenkriztao/akunpy-agent.git" },
+  "bugs": { "url": "https://github.com/zenkriztao/akunpy-agent/issues" },
+  "keywords": ["akunpy", "claude", "chatgpt", "grok", "tradingview", "indonesia", "idr", "pricing", "mcp", "cli"],
+  "author": "Akunpy (https://akunpy.com)",
+  "license": "MIT"
+}

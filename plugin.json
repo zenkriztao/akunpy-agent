@@ -1,0 +1,11 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "akunpy",
+  "version": "1.1.0",
+  "description": "Live akunpy prices (IDR), service status, FAQ and buy links for Claude, ChatGPT, SuperGrok, Gemini and TradingView in Indonesia. Read-only skill + remote MCP server.",
+  "author": { "name": "Akunpy", "url": "https://akunpy.com" },
+  "homepage": "https://akunpy.com/developers",
+  "repository": "https://github.com/zenkriztao/akunpy-agent",
+  "license": "MIT",
+  "keywords": ["akunpy", "claude", "chatgpt", "indonesia", "pricing", "mcp", "idr"]
+}
