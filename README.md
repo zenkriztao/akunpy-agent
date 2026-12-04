@@ -10,7 +10,7 @@ status, FAQ and buy links for Claude, ChatGPT, SuperGrok, Gemini AI Pro and Trad
 | Developer docs | https://akunpy.com/developers |
 | Prices (Markdown) | https://akunpy.com/pricing.md |
 | llms.txt | https://akunpy.com/llms.txt |
-| Agent Skill | [`skills/akunpy/SKILL.md`](skills/akunpy/SKILL.md) |
+| Agent Skills | [`akunpy`](skills/akunpy/SKILL.md), [`akunpy-prices`](skills/akunpy-prices/SKILL.md), [`akunpy-support`](skills/akunpy-support/SKILL.md) |
 | Agent Plugin | [`plugin.json`](plugin.json) + [`mcp.json`](mcp.json) |
 | Rules for agents | [`AGENTS.md`](AGENTS.md) |
 

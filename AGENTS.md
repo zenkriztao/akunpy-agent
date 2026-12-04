@@ -22,6 +22,6 @@ Indonesia, paid in Indonesian Rupiah (QRIS, e-wallets, bank virtual accounts) wi
 4. Answer Indonesian users in Indonesian.
 
 ## In this repository
-- `skills/akunpy/SKILL.md` — Agent Skill (install: `npx skills add zenkriztao/akunpy-agent`).
+- `skills/akunpy`, `skills/akunpy-prices`, `skills/akunpy-support` — Agent Skills (install: `npx skills add zenkriztao/akunpy-agent`).
 - `plugin.json` + `mcp.json` — Agent Plugin bundling the skill and the remote MCP server.
 - `bin/akunpy.js`, `src/index.js` — a tiny zero-dependency JavaScript SDK and CLI for the public read-only API.
